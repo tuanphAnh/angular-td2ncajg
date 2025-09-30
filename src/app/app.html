@@ -1,0 +1,10 @@
+@if(user.age >= 18) {
+<p>bạn có thể xem nội dung này</p>
+}@else {
+<p>nội dung 18+ bạn không thể xem</p>
+}
+
+<input type="text" [value]="user.name" /><br><br>
+<button (click)="user.age = user.age - 1">-</button>
+Age:{{user.age}}
+<button (click)="user.age = user.age + 1">+</button>
